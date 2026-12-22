@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #1c2b33;
+    font: 17px/1.65 "Leelawadee UI", "Noto Sans Thai", Thonburi, Tahoma, sans-serif;
+}
+
+.wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ส่วนแนะนำตัว */
+header {
+    padding: 64px 0;
+    background: #124e4a;
+    color: #fff;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 3.5rem;
+    line-height: 1.15;
+}
+
+.lead {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 22px;
+    border-radius: 6px;
+    background: #fff;
+    color: #124e4a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #d5ece8;
+}
+
+/* ผลงาน */
+h2 {
+    margin: 48px 0 0;
+    font-size: 1.8rem;
+}
+
+article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+    padding: 32px 0;
+    border-bottom: 1px solid #d8e2e1;
+}
+
+article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #c9d6d4;
+    border-radius: 6px;
+}
+
+h3 {
+    margin: 0 0 8px;
+    font-size: 1.35rem;
+    line-height: 1.4;
+}
+
+article p {
+    margin: 0 0 8px;
+}
+
+.tech {
+    color: #54666b;
+}
+
+main a {
+    color: #0b6b62;
+    font-weight: bold;
+}
+
+a:focus-visible {
+    outline: 3px solid #e5a50a;
+    outline-offset: 3px;
+}
+
+.more {
+    margin: 32px 0 64px;
+}
+
+@media (max-width: 680px) {
+    header {
+        padding: 44px 0;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    .lead {
+        font-size: 1.15rem;
+    }
+
+    article {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
