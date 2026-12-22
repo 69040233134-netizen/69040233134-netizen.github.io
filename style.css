@@ -29,7 +29,8 @@ body {
     min-height: 100svh;
     padding: 48px var(--edge);
     overflow: hidden;
-    background: var(--yellow);
+    background: #040816 url("images/stars.svg");
+    color: #fff;
 }
 
 .hero-text {
@@ -78,8 +79,13 @@ h1 {
     text-decoration: none;
 }
 
+.hero .button {
+    background: var(--yellow);
+    color: var(--navy);
+}
+
 .hero .button:hover {
-    background: #2447e0;
+    background: #fff;
 }
 
 .text-link {
@@ -95,8 +101,8 @@ button:focus-visible {
     outline-offset: 4px;
 }
 
-.button:focus-visible {
-    outline-color: var(--navy);
+.hero .button:focus-visible {
+    outline-color: #fff;
 }
 
 /* ลูกโลก: ถ้า Browser ไม่รองรับ WebGL จะเห็นภาพแผนที่ในวงกลมแทน */
@@ -110,9 +116,10 @@ button:focus-visible {
 }
 
 .globe {
+    position: relative;
     aspect-ratio: 1;
     border-radius: 50%;
-    background: url("images/earth.svg") 76% 50% / auto 100%;
+    background: url("images/earth.jpg") 80% 50% / auto 100%;
     cursor: grab;
     touch-action: pan-y;
 }
@@ -125,10 +132,14 @@ button:focus-visible {
     cursor: grabbing;
 }
 
+/* ใหญ่กว่าตัวโลก 16% เพื่อให้มีที่วาดแสงขอบโลก */
 .globe canvas {
-    display: block;
-    width: 100%;
-    height: 100%;
+    position: absolute;
+    top: -8%;
+    left: -8%;
+    width: 116%;
+    height: 116%;
+    pointer-events: none;
 }
 
 .globe:not(.is-ready) canvas {
@@ -274,9 +285,18 @@ footer a {
     text-decoration-thickness: 3px;
 }
 
-footer a:hover,
-.text-link:hover {
+footer a:hover {
     color: #1c3bc4;
+}
+
+.text-link:hover {
+    color: var(--yellow);
+}
+
+footer .credit {
+    margin-top: 40px;
+    font-size: 1rem;
+    font-weight: 400;
 }
 
 /* ---------- จอเล็ก ---------- */

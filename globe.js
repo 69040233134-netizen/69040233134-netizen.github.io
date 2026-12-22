@@ -1,6 +1,6 @@
 "use strict";
 
-// ลูกโลก 3 มิติ: นำแผนที่ images/earth.svg มาห่อเป็นทรงกลมด้วย WebGL
+// ลูกโลก 3 มิติ: นำภาพถ่ายดาวเทียม images/earth.jpg (NASA) มาห่อเป็นทรงกลมด้วย WebGL
 // ลากเพื่อหมุนได้ และมีปุ่มหยุดหมุน
 
 const globe = document.querySelector("#globe");
@@ -25,7 +25,10 @@ uniform sampler2D map;
 uniform float longitude;
 uniform float tilt;
 const float PI = 3.141592653589793;
+const vec3 SUN = normalize(vec3(-0.42, 0.40, 0.82));
 void main() {
+    // เว้นขอบรอบโลกไว้วาดแสงของชั้นบรรยากาศ
+    vec2 point = point * 1.16;
     float r = length(point);
     float edge = fwidth(r);
     vec2 p = r > 0.999 ? point / r * 0.999 : point;
@@ -38,14 +41,26 @@ void main() {
     float a = fract(u), b = fract(u + 0.5) - 0.5;
     u = fwidth(a) < fwidth(b) ? a : b;
     vec3 rgb = texture(map, vec2(u, v)).rgb;
-    float light = dot(n, normalize(vec3(-0.45, 0.55, 0.75)));
-    rgb *= mix(vec3(0.40, 0.46, 0.72), vec3(1.04), smoothstep(-0.35, 0.75, light));
-    float alpha = 1.0 - smoothstep(1.0 - edge * 1.5, 1.0, r);
-    color = vec4(rgb * alpha, alpha);
+    // แสงอาทิตย์: ด้านที่หันหาแสงสว่าง อีกด้านค่อย ๆ มืดลง
+    float light = dot(n, SUN);
+    float day = smoothstep(-0.25, 0.65, light);
+    float sea = smoothstep(0.02, 0.14, rgb.b - rgb.r);
+    rgb = pow(rgb, vec3(0.82)) * mix(vec3(0.05, 0.07, 0.14), vec3(1.12), day);
+    // แสงสะท้อนบนผิวน้ำ
+    float glint = pow(max(reflect(-SUN, n).z, 0.0), 22.0);
+    rgb += vec3(0.75, 0.85, 1.0) * glint * sea * 0.32;
+    // ชั้นบรรยากาศ: ขอบโลกเป็นสีฟ้า และเรืองออกไปด้านนอก
+    float rim = pow(1.0 - n.z, 2.6);
+    rgb += vec3(0.30, 0.58, 1.0) * rim * (0.12 + 0.95 * day);
+    float inside = 1.0 - smoothstep(1.0 - edge * 1.5, 1.0, r);
+    float facing = smoothstep(-0.75, 0.75, dot(point / max(r, 0.001), normalize(SUN.xy)));
+    float glow = pow(clamp((1.16 - r) / 0.16, 0.0, 1.0), 2.6) * (0.10 + 0.60 * facing);
+    vec3 air = vec3(0.32, 0.60, 1.0) * glow;
+    color = vec4(mix(air, min(rgb, 1.0), inside), mix(glow, 1.0, inside));
 }`;
 
 // เริ่มโดยหันฝั่งเอเชียตะวันออกเฉียงใต้
-const view = { longitude: 78 * Math.PI / 180, tilt: 0.3, speed: 0 };
+const view = { longitude: 92 * Math.PI / 180, tilt: 0.3, speed: 0 };
 const AUTO_SPEED = 0.12; // เรเดียนต่อวินาที
 let spinning = !reduceMotion;
 let dragging = false;
@@ -69,10 +84,10 @@ async function setup() {
     if (!gl) return;
 
     const image = new Image();
-    image.src = "images/earth.svg";
+    image.src = "images/earth.jpg";
     await image.decode();
 
-    // วาด SVG ลง canvas ความละเอียดสูงก่อน เพื่อให้ลายคมชัด
+    // ย่อภาพให้ไม่เกินขนาดที่การ์ดจอรองรับ
     const sheet = document.createElement("canvas");
     sheet.width = Math.min(4096, gl.getParameter(gl.MAX_TEXTURE_SIZE));
     sheet.height = sheet.width / 2;
