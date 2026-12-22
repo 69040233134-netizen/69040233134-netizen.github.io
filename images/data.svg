@@ -1,0 +1,34 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' width='400' height='200' shape-rendering='geometricPrecision'>
+<svg x='0' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><g fill='#7be3b6'><circle cx='12.500' cy='12.500' r='6'/><circle cx='37.500' cy='12.500' r='6'/><circle cx='12.500' cy='37.500' r='6'/><circle cx='37.500' cy='37.500' r='6'/></g></svg>
+<svg x='50' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/></svg>
+<svg x='100' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/><g fill='#05392f'><circle cx='12.500' cy='12.500' r='6'/><circle cx='37.500' cy='12.500' r='6'/><circle cx='12.500' cy='37.500' r='6'/><circle cx='37.500' cy='37.500' r='6'/></g></svg>
+<svg x='150' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><path d='M5 10H16V50H5z M19.500 28H30.500V50H19.500z M34 18H45V50H34z' fill='#7be3b6'/></svg>
+<svg x='200' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#06735a'/></svg>
+<svg x='250' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#05392f'/></svg>
+<svg x='300' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M5 30H16V50H5z M19.500 18H30.500V50H19.500z M34 6H45V50H34z' fill='#7be3b6'/></svg>
+<svg x='350' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/></svg>
+<svg x='0' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/><circle cx='25' cy='25' r='19' fill='#05392f'/><path d='M25 25V6A19 19 0 0 1 44 25z' fill='#06735a'/></svg>
+<svg x='50' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><path d='M5 30H16V50H5z M19.500 18H30.500V50H19.500z M34 6H45V50H34z' fill='#7be3b6'/></svg>
+<svg x='100' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#7be3b6'/></svg>
+<svg x='150' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/><circle cx='25' cy='25' r='19' fill='#05392f'/><path d='M25 25V6A19 19 0 0 1 44 25z' fill='#06735a'/></svg>
+<svg x='200' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#ffc04d'/></svg>
+<svg x='250' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><g fill='#ffc04d'><circle cx='12.500' cy='12.500' r='6'/><circle cx='37.500' cy='12.500' r='6'/><circle cx='12.500' cy='37.500' r='6'/><circle cx='37.500' cy='37.500' r='6'/></g></svg>
+<svg x='300' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#06735a'/></svg>
+<svg x='350' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><circle cx='25' cy='25' r='19' fill='#ffc04d'/><path d='M25 25V6A19 19 0 0 1 44 25z' fill='#06735a'/></svg>
+<svg x='0' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><g fill='#ffc04d'><circle cx='12.500' cy='12.500' r='6'/><circle cx='37.500' cy='12.500' r='6'/><circle cx='12.500' cy='37.500' r='6'/><circle cx='37.500' cy='37.500' r='6'/></g></svg>
+<svg x='50' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#06735a'/></svg>
+<svg x='100' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#7be3b6'/></svg>
+<svg x='150' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/><path d='M5 30H16V50H5z M19.500 18H30.500V50H19.500z M34 6H45V50H34z' fill='#05392f'/></svg>
+<svg x='200' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/></svg>
+<svg x='250' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M5 30H16V50H5z M19.500 18H30.500V50H19.500z M34 6H45V50H34z' fill='#ffc04d'/></svg>
+<svg x='300' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/><path d='M5 10H16V50H5z M19.500 28H30.500V50H19.500z M34 18H45V50H34z' fill='#06735a'/></svg>
+<svg x='350' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/></svg>
+<svg x='0' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/></svg>
+<svg x='50' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><path d='M5 10H16V50H5z M19.500 28H30.500V50H19.500z M34 18H45V50H34z' fill='#7be3b6'/></svg>
+<svg x='100' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffc04d'/></svg>
+<svg x='150' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><circle cx='25' cy='25' r='19' fill='#7be3b6'/><path d='M25 25V6A19 19 0 0 1 44 25z' fill='#ffc04d'/></svg>
+<svg x='200' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#7be3b6'/></svg>
+<svg x='250' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#7be3b6'/><circle cx='25' cy='25' r='19' fill='#05392f'/><path d='M25 25V6A19 19 0 0 1 44 25z' fill='#06735a'/></svg>
+<svg x='300' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#06735a'/><path d='M0 50V36L17 22 32 30 50 8V50z' fill='#ffc04d'/></svg>
+<svg x='350' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#05392f'/><g fill='#ffc04d'><circle cx='12.500' cy='12.500' r='6'/><circle cx='37.500' cy='12.500' r='6'/><circle cx='12.500' cy='37.500' r='6'/><circle cx='37.500' cy='37.500' r='6'/></g></svg>
+</svg>

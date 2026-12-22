@@ -1,0 +1,34 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' width='400' height='200' shape-rendering='geometricPrecision'>
+<svg x='0' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M30 0H50L20 50H0z' fill='#0f1e6e'/></svg>
+<svg x='50' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M7 9H43V41H7z' fill='#ffd84a'/><path d='M7 9H43V18H7z' fill='#2447e0'/></svg>
+<svg x='100' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M30 0H50L20 50H0z' fill='#ffd84a'/></svg>
+<svg x='150' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M7 9H43V41H7z' fill='#83c9ff'/><path d='M7 9H43V18H7z' fill='#ffd84a'/></svg>
+<svg x='200' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#2447e0'/></svg>
+<svg x='250' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M34 10 16 25 34 40' fill='none' stroke='#83c9ff' stroke-width='9'/></svg>
+<svg x='300' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M16 10 34 25 16 40' fill='none' stroke='#2447e0' stroke-width='9'/></svg>
+<svg x='350' y='0' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M7 9H43V41H7z' fill='#ffd84a'/><path d='M7 9H43V18H7z' fill='#0f1e6e'/></svg>
+<svg x='0' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M34 10 16 25 34 40' fill='none' stroke='#ffd84a' stroke-width='9'/></svg>
+<svg x='50' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#83c9ff'/></svg>
+<svg x='100' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M34 10 16 25 34 40' fill='none' stroke='#0f1e6e' stroke-width='9'/></svg>
+<svg x='150' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M50 50H0A50 50 0 0 1 50 0z' fill='#83c9ff'/></svg>
+<svg x='200' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M34 10 16 25 34 40' fill='none' stroke='#ffd84a' stroke-width='9'/></svg>
+<svg x='250' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M16 10 34 25 16 40' fill='none' stroke='#2447e0' stroke-width='9'/></svg>
+<svg x='300' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M30 0H50L20 50H0z' fill='#83c9ff'/></svg>
+<svg x='350' y='50' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M34 10 16 25 34 40' fill='none' stroke='#0f1e6e' stroke-width='9'/></svg>
+<svg x='0' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M50 50H0A50 50 0 0 1 50 0z' fill='#0f1e6e'/></svg>
+<svg x='50' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#ffd84a'/></svg>
+<svg x='100' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M7 9H43V41H7z' fill='#ffd84a'/><path d='M7 9H43V18H7z' fill='#0f1e6e'/></svg>
+<svg x='150' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#83c9ff'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#2447e0'/></svg>
+<svg x='200' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/></svg>
+<svg x='250' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#83c9ff'/><path d='M0 0H50A50 50 0 0 1 0 50z' fill='#2447e0'/></svg>
+<svg x='300' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M7 9H43V41H7z' fill='#2447e0'/><path d='M7 9H43V18H7z' fill='#0f1e6e'/></svg>
+<svg x='350' y='100' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M16 10 34 25 16 40' fill='none' stroke='#ffd84a' stroke-width='9'/></svg>
+<svg x='0' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M16 10 34 25 16 40' fill='none' stroke='#83c9ff' stroke-width='9'/></svg>
+<svg x='50' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#ffd84a'/><path d='M7 9H43V41H7z' fill='#0f1e6e'/><path d='M7 9H43V18H7z' fill='#2447e0'/></svg>
+<svg x='100' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M30 0H50L20 50H0z' fill='#83c9ff'/></svg>
+<svg x='150' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M50 50H0A50 50 0 0 1 50 0z' fill='#83c9ff'/></svg>
+<svg x='200' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M34 10 16 25 34 40' fill='none' stroke='#ffd84a' stroke-width='9'/></svg>
+<svg x='250' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#2447e0'/><path d='M50 50H0A50 50 0 0 1 50 0z' fill='#83c9ff'/></svg>
+<svg x='300' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#83c9ff'/><path d='M30 0H50L20 50H0z' fill='#0f1e6e'/></svg>
+<svg x='350' y='150' width='50' height='50'><path d='M0 0H50V50H0z' fill='#0f1e6e'/><path d='M50 50H0A50 50 0 0 1 50 0z' fill='#ffd84a'/></svg>
+</svg>
