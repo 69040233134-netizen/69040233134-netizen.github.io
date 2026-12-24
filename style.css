@@ -175,6 +175,7 @@ button:focus-visible {
     color: #fff;
 }
 
+.session { --color: #b0185e; --deep: #440a2c; --light: #ffd166; --art: url("images/session.svg"); }
 .cyber { --color: #c23a12; --deep: #4f1206; --light: #ffe28a; --art: url("images/cyber.svg"); }
 .ai    { --color: #7a2bc4; --deep: #30105a; --light: #ffb340; --art: url("images/ai.svg"); }
 .web   { --color: #2447e0; --deep: #0f1e6e; --light: #ffd84a; --art: url("images/web.svg"); }
